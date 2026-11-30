@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prime Number Checker</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <h1>Prime Number Checker</h1>
+
+            <p>
+                Enter a number to find out whether it is
+                a prime number or not.
+            </p>
+        </section>
+
+        <section class="checker-card">
+
+            <h2>Enter a Number</h2>
+
+            <input
+                type="number"
+                id="numberInput"
+                placeholder="Enter a number"
+                step="1"
+            >
+
+            <div class="buttons">
+                <button id="checkButton">Check Number</button>
+                <button id="clearButton" class="clear">Clear</button>
+            </div>
+
+            <div id="result" class="result hidden" aria-live="polite">
+                <span id="resultIcon"></span>
+
+                <div>
+                    <h3 id="resultTitle"></h3>
+                    <p id="resultMessage"></p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="information">
+
+            <h2>What is a Prime Number?</h2>
+
+            <p>
+                A prime number is a number greater than 1
+                that can only be divided evenly by 1 and itself.
+            </p>
+
+            <div class="examples">
+                <div>2 <span>Prime</span></div>
+                <div>7 <span>Prime</span></div>
+                <div>9 <span class="not-prime">Not Prime</span></div>
+                <div>15 <span class="not-prime">Not Prime</span></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="js/primeChecker.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
